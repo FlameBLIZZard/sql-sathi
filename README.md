@@ -18,6 +18,8 @@ Spider dev: 1,034 questions over 20 databases that never appear in training.
 | Qwen2.5-1.5B-Instruct, 3-shot | 47.6% (492) |
 | **SQL-Sathi (LoRA, 2 epochs)** | **68.6% (709)** |
 
+![Execution accuracy by difficulty, base vs fine-tuned](results/accuracy_by_difficulty.png)
+
 | Difficulty (Spider rules) | Questions | Base, zero-shot | SQL-Sathi |
 |---|---|---|---|
 | easy | 246 | 66.7% | 86.6% |
