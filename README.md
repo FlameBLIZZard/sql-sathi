@@ -1,5 +1,7 @@
 # SQL-Sathi
 
+[![ci](https://github.com/FlameBLIZZard/sql-sathi/actions/workflows/ci.yml/badge.svg)](https://github.com/FlameBLIZZard/sql-sathi/actions/workflows/ci.yml) ![Python 3.12](https://img.shields.io/badge/python-3.12-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 A small open LLM (Qwen2.5-1.5B-Instruct) fine-tuned with LoRA for text-to-SQL on Spider,
 scored by **execution accuracy**: the predicted SQL is run on the real Spider SQLite
 database and its result compared with the gold query's result.
