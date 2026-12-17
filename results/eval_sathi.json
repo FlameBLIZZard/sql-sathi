@@ -1,0 +1,39 @@
+{
+  "name": "sathi",
+  "n": 1034,
+  "exec_acc": 0.6857,
+  "correct": 709,
+  "by_hardness": {
+    "easy": {
+      "n": 246,
+      "acc": 0.8659
+    },
+    "medium": {
+      "n": 444,
+      "acc": 0.7117
+    },
+    "hard": {
+      "n": 185,
+      "acc": 0.5892
+    },
+    "extra": {
+      "n": 159,
+      "acc": 0.4465
+    }
+  },
+  "error_categories": {
+    "schema": 144,
+    "joins": 47,
+    "other": 36,
+    "conditions": 32,
+    "nesting": 26,
+    "aggregation": 21,
+    "select": 16,
+    "invalid": 3
+  },
+  "outcomes": {
+    "ok": 709,
+    "mismatch": 178,
+    "pred_error": 147
+  }
+}

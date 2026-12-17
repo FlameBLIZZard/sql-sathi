@@ -1,0 +1,10 @@
+{
+  "name": "sathi",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": "checkpoints/sathi/final",
+  "shots": 0,
+  "shot_ids": [],
+  "n": 1034,
+  "seconds": 91.9,
+  "gpu": "AMD Radeon RX 7900 XTX"
+}
