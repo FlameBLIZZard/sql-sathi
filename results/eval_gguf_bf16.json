@@ -1,0 +1,39 @@
+{
+  "name": "gguf_bf16",
+  "n": 1034,
+  "exec_acc": 0.677,
+  "correct": 700,
+  "by_hardness": {
+    "easy": {
+      "n": 246,
+      "acc": 0.8618
+    },
+    "medium": {
+      "n": 444,
+      "acc": 0.7162
+    },
+    "hard": {
+      "n": 185,
+      "acc": 0.5622
+    },
+    "extra": {
+      "n": 159,
+      "acc": 0.4151
+    }
+  },
+  "error_categories": {
+    "schema": 149,
+    "joins": 47,
+    "conditions": 39,
+    "other": 35,
+    "nesting": 29,
+    "aggregation": 22,
+    "select": 10,
+    "invalid": 3
+  },
+  "outcomes": {
+    "ok": 700,
+    "mismatch": 182,
+    "pred_error": 152
+  }
+}

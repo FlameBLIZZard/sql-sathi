@@ -31,6 +31,21 @@ Fine-tuning fixed 227 questions the base model got wrong and broke 56 it had rig
 The checkpoint to report (the final one, after 2 epochs) was fixed before scoring;
 no other checkpoint was scored on dev.
 
+### GGUF builds (llama.cpp / Ollama)
+
+The adapter merged into the base model (`scripts/merge_lora.py`), converted with llama.cpp b13418 and quantized,
+then rescored on the same 1,034 questions with llama-server, zero-shot and greedy (`scripts/score_ggufs.sh`):
+
+| Build | Size | Execution accuracy |
+|---|---|---|
+| PyTorch bf16 (reference) | 3.1 GB | 68.6% (709) |
+| GGUF bf16 (no quantization) | 3.1 GB | 67.7% (700) |
+| GGUF Q8_0 | 1.65 GB | 68.0% (703) |
+| GGUF Q4_K_M | 0.99 GB | 67.0% (693) |
+
+Q4_K_M keeps 98.6% of Q8_0's accuracy at 60% of its size. The GGUF files are on
+[Hugging Face](https://huggingface.co/AdityaBhoite/sql-sathi-qwen2.5-1.5b-lora).
+
 ### Where the errors are
 
 Each wrong answer is put in one category by comparing the structure of the predicted and gold

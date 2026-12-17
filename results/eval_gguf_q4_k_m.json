@@ -1,0 +1,39 @@
+{
+  "name": "gguf_q4_k_m",
+  "n": 1034,
+  "exec_acc": 0.6702,
+  "correct": 693,
+  "by_hardness": {
+    "easy": {
+      "n": 246,
+      "acc": 0.8659
+    },
+    "medium": {
+      "n": 444,
+      "acc": 0.7027
+    },
+    "hard": {
+      "n": 185,
+      "acc": 0.5676
+    },
+    "extra": {
+      "n": 159,
+      "acc": 0.3962
+    }
+  },
+  "error_categories": {
+    "schema": 147,
+    "joins": 46,
+    "other": 45,
+    "conditions": 35,
+    "aggregation": 28,
+    "nesting": 26,
+    "select": 10,
+    "invalid": 4
+  },
+  "outcomes": {
+    "ok": 693,
+    "mismatch": 190,
+    "pred_error": 151
+  }
+}

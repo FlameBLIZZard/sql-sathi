@@ -1,0 +1,39 @@
+{
+  "name": "gguf_q8_0",
+  "n": 1034,
+  "exec_acc": 0.6799,
+  "correct": 703,
+  "by_hardness": {
+    "easy": {
+      "n": 246,
+      "acc": 0.8699
+    },
+    "medium": {
+      "n": 444,
+      "acc": 0.723
+    },
+    "hard": {
+      "n": 185,
+      "acc": 0.5514
+    },
+    "extra": {
+      "n": 159,
+      "acc": 0.4151
+    }
+  },
+  "error_categories": {
+    "schema": 147,
+    "joins": 48,
+    "conditions": 36,
+    "other": 35,
+    "nesting": 29,
+    "aggregation": 21,
+    "select": 10,
+    "invalid": 5
+  },
+  "outcomes": {
+    "ok": 703,
+    "mismatch": 180,
+    "pred_error": 151
+  }
+}

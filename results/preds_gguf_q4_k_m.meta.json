@@ -1,0 +1,11 @@
+{
+  "name": "gguf_q4_k_m",
+  "model_path": "models/sql-sathi-1.5b-Q4_K_M.gguf",
+  "runtime": "llama.cpp llama-server",
+  "build": "b13418-b06819177",
+  "shots": 0,
+  "n": 1034,
+  "seconds": 68.0,
+  "completion_tokens": 30434,
+  "parallel_requests": 8
+}
