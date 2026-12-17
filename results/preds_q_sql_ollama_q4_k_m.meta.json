@@ -1,0 +1,8 @@
+{
+  "name": "q_sql_ollama_q4_k_m",
+  "runtime": "Ollama via q sql",
+  "model": "hf.co/AdityaBhoite/sql-sathi-qwen2.5-1.5b-lora:Q4_K_M",
+  "n": 1034,
+  "seconds": 108.6,
+  "parallel_requests": 4
+}

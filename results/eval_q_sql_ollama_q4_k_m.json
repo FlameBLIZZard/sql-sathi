@@ -1,0 +1,39 @@
+{
+  "name": "q_sql_ollama_q4_k_m",
+  "n": 1034,
+  "exec_acc": 0.6702,
+  "correct": 693,
+  "by_hardness": {
+    "easy": {
+      "n": 246,
+      "acc": 0.8577
+    },
+    "medium": {
+      "n": 444,
+      "acc": 0.705
+    },
+    "hard": {
+      "n": 185,
+      "acc": 0.5676
+    },
+    "extra": {
+      "n": 159,
+      "acc": 0.4025
+    }
+  },
+  "error_categories": {
+    "schema": 148,
+    "other": 46,
+    "joins": 46,
+    "conditions": 34,
+    "nesting": 27,
+    "aggregation": 27,
+    "select": 10,
+    "invalid": 3
+  },
+  "outcomes": {
+    "ok": 693,
+    "mismatch": 190,
+    "pred_error": 151
+  }
+}
