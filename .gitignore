@@ -6,3 +6,4 @@ hf/
 data/raw/
 checkpoints/
 models/
+*.log
