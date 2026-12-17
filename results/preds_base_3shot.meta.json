@@ -1,0 +1,14 @@
+{
+  "name": "base_3shot",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": null,
+  "shots": 3,
+  "shot_ids": [
+    "What are the top 3 artists with the largest number of songs in the language Bangla?",
+    "When was the school with the largest enrollment founded?",
+    "Show the name and location of track with 1 race."
+  ],
+  "n": 1034,
+  "seconds": 176.9,
+  "gpu": "AMD Radeon RX 7900 XTX"
+}

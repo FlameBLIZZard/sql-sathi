@@ -1,0 +1,39 @@
+{
+  "name": "base_0shot",
+  "n": 1034,
+  "exec_acc": 0.5203,
+  "correct": 538,
+  "by_hardness": {
+    "easy": {
+      "n": 246,
+      "acc": 0.6667
+    },
+    "medium": {
+      "n": 444,
+      "acc": 0.5563
+    },
+    "hard": {
+      "n": 185,
+      "acc": 0.4378
+    },
+    "extra": {
+      "n": 159,
+      "acc": 0.2893
+    }
+  },
+  "error_categories": {
+    "schema": 235,
+    "nesting": 87,
+    "joins": 75,
+    "aggregation": 26,
+    "conditions": 22,
+    "select": 20,
+    "other": 16,
+    "invalid": 15
+  },
+  "outcomes": {
+    "ok": 538,
+    "pred_error": 250,
+    "mismatch": 246
+  }
+}

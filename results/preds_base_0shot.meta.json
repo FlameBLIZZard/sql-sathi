@@ -1,0 +1,10 @@
+{
+  "name": "base_0shot",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": null,
+  "shots": 0,
+  "shot_ids": [],
+  "n": 1034,
+  "seconds": 110.6,
+  "gpu": "AMD Radeon RX 7900 XTX"
+}

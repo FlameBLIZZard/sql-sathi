@@ -1,0 +1,39 @@
+{
+  "name": "base_3shot",
+  "n": 1034,
+  "exec_acc": 0.4758,
+  "correct": 492,
+  "by_hardness": {
+    "easy": {
+      "n": 246,
+      "acc": 0.6667
+    },
+    "medium": {
+      "n": 444,
+      "acc": 0.5023
+    },
+    "hard": {
+      "n": 185,
+      "acc": 0.3351
+    },
+    "extra": {
+      "n": 159,
+      "acc": 0.2704
+    }
+  },
+  "error_categories": {
+    "schema": 263,
+    "joins": 94,
+    "nesting": 83,
+    "select": 29,
+    "other": 22,
+    "invalid": 18,
+    "aggregation": 17,
+    "conditions": 16
+  },
+  "outcomes": {
+    "ok": 492,
+    "pred_error": 281,
+    "mismatch": 261
+  }
+}
